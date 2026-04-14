@@ -4,8 +4,11 @@
  */
 package InterfazUsuario;
 
+import static MetodosOrdenamiento.Ordenamientos.insertionSort;
 import static MetodosOrdenamiento.Ordenamientos.ordenamientoBurbuja;
 import static MetodosOrdenamiento.Ordenamientos.ordenamientoSeleccion;
+import static MetodosOrdenamiento.Ordenamientos.quicksort;
+import static MetodosOrdenamiento.Ordenamientos.mergeSort;
 
 /**
  *
@@ -25,6 +28,23 @@ public class Main {
         ordenamientoSeleccion(datos2);
         System.out.println("\nArreglo ordenado por seleccion:");
         for (int i : datos2) System.out.print(i + " ");
+        
+        int[] datos3 = {10,4,24,3,8,12};
+        insertionSort(datos3);
+        System.out.println("\nArreglo ordenado por Inserccion:");
+        for (int i : datos3) System.out.print(i + " ");
+        
+        int[] datos4 = {2,1,2,0,8,-3};
+        quicksort(datos4, 0, datos4.length - 1);
+        System.out.println("\nArreglo ordenado por quicksort:");
+        for (int i : datos4) System.out.print(i + " ");
+        
+        int[] datos5 = {38, 27, 43, 3, 9, 82, 10};
+        mergeSort(datos5, 0, datos5.length - 1);
+        System.out.println("\nArreglo ordenado por merge sort:");
+        for (int i : datos5) System.out.print(i + " ");
+        
+        
          
      }
     
